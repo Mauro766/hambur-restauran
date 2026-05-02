@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    position: fixed;
+    padding: 30px 4%;
+    box-sizing: border-box;
+    z-index: 1000;
+}
+
+.logo{
+    margin: 10px;
+    width: 140px;
+}
+
+.btn-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    gap: 15px;
+}
+
+
+nav{
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+a{
+    text-decoration: none;
+    color: #452600;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Alkalami';
+    position: relative;
+    transition: transform 0.3s ease, text-shadow 0.3s ease, opacity 0.3s ease;
+}
+
+a:hover {
+    transform: scale(1.1);
+    text-shadow: 0px 4px 10px rgba(255, 166, 77, 0.4);
+    opacity: 0.8;
+}
+
+a:active {
+    transform: scale(0.95);
+    opacity: 1;
+}
+
+.icon{
+    width: 30px;
+}
+
+/* Android / Mobile Responsiveness */
+@media (max-width: 768px) {
+    .header {
+        padding: 15px 5%;
+    }
+
+    .logo {
+        width: 100px;
+        margin: 5px;
+    }
+
+    nav {
+        gap: 1rem;
+        padding: 5px;
+    }
+
+    nav a {
+        display: none; /* Hide text links on mobile to avoid crowding */
+    }
+
+    .btn-container {
+        gap: 10px;
+        padding: 5px;
+    }
+
+    .icon {
+        width: 24px;
+    }
+}
+
+/* If you want a hamburger menu later, we can add it. 
+   For now, we keep the icons (Cart/User) visible on mobile. */

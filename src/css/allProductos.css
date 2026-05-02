@@ -1,0 +1,35 @@
+.sectionAll {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    align-items: center;
+    justify-content: center;
+    background-color: #452600;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+}
+
+.sectionAll h2 {
+    align-self: flex-start;
+    margin-top: 8%;
+    margin-left: 13%;
+    margin-bottom: 0%;
+    color: #ffa64d;
+
+}
+
+@media (max-width: 768px) {
+    .sectionAll h2 {
+        margin-left: 5%;
+        margin-top: 15%;
+    }
+}
+
+.sectionAll div {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+}

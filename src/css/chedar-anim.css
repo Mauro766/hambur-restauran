@@ -1,0 +1,14 @@
+.chedaranim-container{
+    display: flex;
+    position: absolute;
+    top: -13%;
+    right: 2%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.chedaranim{
+    width: 500px;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 5%, black 15%);
+    mask-image: linear-gradient(to bottom, transparent 5%, black 15%);
+}

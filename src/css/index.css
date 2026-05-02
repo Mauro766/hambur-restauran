@@ -1,0 +1,9 @@
+body {
+    background-color: #ffa64d;
+    margin: 0%;
+    overflow-x: hidden;
+    font-smooth: always;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-overflow-scrolling: touch;
+}

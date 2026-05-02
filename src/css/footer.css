@@ -1,0 +1,117 @@
+.footer {
+    background-color: #0a0a0a;
+    color: #ffa64d;
+    padding: 60px 10% 20px;
+    font-family: 'Alan Sans', sans-serif;
+    border-top: 1px solid rgba(255, 166, 77, 0.2);
+    overflow: hidden;
+ 
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-logo {
+    width: 120px;
+    margin-bottom: 20px;
+    filter: drop-shadow(0 0 10px rgba(255, 166, 77, 0.3));
+}
+
+.footer-column h3 {
+    font-family: 'Alkalami';
+    font-size: 1.5rem;
+    color: #ffa64d;
+    margin-bottom: 20px;
+}
+
+.footer-column p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: rgba(255, 166, 77, 0.8);
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: rgba(255, 166, 77, 0.8);
+    transition: color 0.3s ease, transform 0.3s ease;
+    display: inline-block;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+    transform: translateX(5px);
+}
+
+.footer-socials {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #452600;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffa64d;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icon:hover {
+    background-color: #ffa64d;
+    color: #452600;
+    transform: translateY(-5px);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 166, 77, 0.2);
+}
+
+.footer-bottom p {
+    font-size: 0.9rem;
+    color: rgba(255, 166, 77, 0.6);
+}
+
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer-column {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .footer-links a:hover {
+        transform: translateY(-3px) translateX(0);
+    }
+}
